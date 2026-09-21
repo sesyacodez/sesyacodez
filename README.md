@@ -1,8 +1,6 @@
 <h1 align="center">Hi there, I'm Stefaniia 👋</h1>
 
-<p align="center">
-	AI & Software Engineer building at the intersection of <strong>LLMs</strong>, <strong>agentic workflows</strong>, and <strong>intuitive UI</strong>
-</p>
+<p align="center"> AI Engineer building <strong>real-time voice agents</strong>, <strong>LLM backends</strong>, and <strong>intuitive UI</strong></p>
 
 <p align="center">
 	<a href="https://instagram.com/stefaniakoldovska"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
