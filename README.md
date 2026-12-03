@@ -12,11 +12,8 @@
 
 ## 💫 About Me
 
-- 🔭 I’m currently building: an AI-powered, adaptive mentorship platform.
 - 🎥 I’m creating: technical content on mastering AI agents + LLM workflows for real coding productivity.
 - 👯 I’m open to collaborating on: multi-agent orchestration, autonomous decision-making, and stateful workflows.
-- 🤝 I’d love help with: sharpening backend architecture skills while moving from frontend to full-stack AI apps.
-- 🌱 I’m currently learning: scalable backend architecture for LLM-integrated systems and robust agent state management.
 - 💬 Ask me about: AI-assisted development in modern web stacks.
 - ⚡ Fun fact: My whole setup is pink and I wouldn't have it any other way.
   
